@@ -28,7 +28,7 @@ def render_sound_samples(
     potencia: float = 1.0,
 ) -> tuple[str, list[int]]:
     """
-    Devuelve (nombre_variante, lista_muestras_pcm16).
+    # Devuelve (nombre_variante, lista_muestras_pcm16).
     Soporta múltiples variantes por categoría con flechas < y >.
     """
     pot = max(0.25, min(2.2, potencia))
